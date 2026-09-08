@@ -1,6 +1,6 @@
 # Hi, I'm Abubakar 👋
 
-Software Developer & Systems Engineer building, fintech platforms, Payment systems, Telecom Integrations, backend systems and distributed applications.
+Software Developer & Systems Engineer building fintech platforms, Payment systems, Telecom Integrations, backend systems and distributed applications.
 
 ##  Tech Stack
 
